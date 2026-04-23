@@ -454,8 +454,13 @@ textarea {
   padding: 0;
 }
 
+.footer-links li {
+  padding: 0.52rem 0;
+}
+
 .footer-links li + li {
-  margin-top: 0.52rem;
+  margin-top: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.78);
 }
 
 .footer-links a,
